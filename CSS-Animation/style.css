@@ -18,5 +18,6 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            transform: translate(200px)
-        }
+            /* transform: translateX(200px); */
+            transition: transform(200px) 1s ease-in-out;
+        }   
