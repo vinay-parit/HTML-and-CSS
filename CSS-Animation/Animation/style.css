@@ -4,3 +4,30 @@
     box-sizing: border-box;
 }
 
+.container{
+    height: 80vh;
+    width: 80vw;
+    background-color: thistle;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+    background-color:snow;
+    animation: something 3s cubic-bezier(1, -0.02, 0.33, 0.72) 1s infinite;
+}
+
+
+
+
+
+
+@keyframes something {
+    from{
+         transform: translate(-105px)   
+    }
+    to{
+        transform: translate(500px) rotate(200deg)
+    }
+}
