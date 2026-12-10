@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.container{
+    height: 80vh;
+    width: 80vw;
+    background-color: tomato;
+    border: 2px dashed black;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: royalblue;
+    border: 1px solid black;
+    transition-property: transform;
+    transition-duration: 3s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 1s;
+    
+
+    transform: translateX(20vw) translateY(20vh) ;
+}
