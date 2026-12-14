@@ -9,6 +9,7 @@
     width: 100%;
     display: flex;
     gap: 2rem;
+    overflow: hidden;
 }
 
 .marquee-track{
@@ -16,5 +17,15 @@
     width: 100%;
     background-color: royalblue;
     flex-shrink: 0;
+    animation: marquee 2s linear infinite;
 }
 
+@keyframes marquee {
+    from{
+        transform: translate(0%);
+    }
+    to{
+        transform: translate(-100%);
+    }
+
+}
