@@ -8,7 +8,6 @@
     height: 40vh;
     width: 100%;
     display: flex;
-    gap: 2rem;
     overflow: hidden;
 }
 
@@ -17,7 +16,16 @@
     width: 100%;
     background-color: royalblue;
     flex-shrink: 0;
-    animation: marquee 2s linear infinite;
+    animation: marquee 5s cubic-bezier(0.49, 0.51, 0.49, 0.5) infinite;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.marquee-track img{
+    height: 90%;
+    object-fit: cover;
 }
 
 @keyframes marquee {
