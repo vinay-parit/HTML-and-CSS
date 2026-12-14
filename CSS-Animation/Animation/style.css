@@ -25,9 +25,9 @@
 
 @keyframes something {
     from{
-         transform: translate(-105px)   
+        
     }
     to{
-        transform: translate(500px) rotate(200deg)
+        transform: translate(500px) rotate(200deg) scale(1.5)
     }
 }
